@@ -1,0 +1,41 @@
+{
+  "keywords": ["宠物", "宠物友好", "萌宠", "它经济", "宠物展", "领养", "动物医院", "猫", "狗"],
+  "sources": [
+    {
+      "name": "武汉市商务局",
+      "type": "news",
+      "url": "https://sw.wuhan.gov.cn/xwdt/gzdt/",
+      "city": "武汉"
+    },
+    {
+      "name": "武汉市人民政府",
+      "type": "news",
+      "url": "https://www.wuhan.gov.cn/zwgk/tzgg/",
+      "city": "武汉"
+    },
+    {
+      "name": "世界宠物博览会",
+      "type": "event",
+      "url": "https://www.worldpetfair.com/",
+      "city": "武汉"
+    },
+    {
+      "name": "亚洲宠物展",
+      "type": "forecast",
+      "url": "https://www.petfairasia.com/",
+      "city": "上海"
+    },
+    {
+      "name": "豆瓣同城武汉",
+      "type": "community",
+      "url": "https://www.douban.com/location/wuhan/events/future-all",
+      "city": "武汉"
+    },
+    {
+      "name": "新华网食品",
+      "type": "news",
+      "url": "https://www.news.cn/food/",
+      "city": "全国"
+    }
+  ]
+}
