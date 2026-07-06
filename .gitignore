@@ -43,3 +43,9 @@ scripts/.token_cache
 scripts/*.xlsx
 scripts/notice.txt
 scripts/ai_place_candidates*.json
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+!.env.example
